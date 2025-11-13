@@ -1,0 +1,50 @@
+{
+  "GET /items/{id}" : {
+    "transaction" : "GET /items/{id}",
+    "sampleCount" : 158469,
+    "errorCount" : 158469,
+    "errorPct" : 100.0,
+    "meanResTime" : 85.40353633833875,
+    "medianResTime" : 118.0,
+    "minResTime" : 0.0,
+    "maxResTime" : 1499.0,
+    "pct1ResTime" : 218.0,
+    "pct2ResTime" : 261.0,
+    "pct3ResTime" : 392.0,
+    "throughput" : 165.03611717461217,
+    "receivedKBytesPerSec" : 57.85934186102126,
+    "sentKBytesPerSec" : 20.1283120021261
+  },
+  "Total" : {
+    "transaction" : "Total",
+    "sampleCount" : 528285,
+    "errorCount" : 185893,
+    "errorPct" : 35.188015,
+    "meanResTime" : 153.30082436563336,
+    "medianResTime" : 177.0,
+    "minResTime" : 0.0,
+    "maxResTime" : 2215.0,
+    "pct1ResTime" : 383.0,
+    "pct2ResTime" : 442.0,
+    "pct3ResTime" : 586.0,
+    "throughput" : 550.1272524305007,
+    "receivedKBytesPerSec" : 139.22648508246414,
+    "sentKBytesPerSec" : 77.30365290689016
+  },
+  "GET /items?categoryId=..." : {
+    "transaction" : "GET /items?categoryId=...",
+    "sampleCount" : 369816,
+    "errorCount" : 27424,
+    "errorPct" : 7.41558,
+    "meanResTime" : 182.39533443658388,
+    "medianResTime" : 227.0,
+    "minResTime" : 7.0,
+    "maxResTime" : 2215.0,
+    "pct1ResTime" : 418.0,
+    "pct2ResTime" : 485.0,
+    "pct3ResTime" : 674.9900000000016,
+    "throughput" : 385.10625890350474,
+    "receivedKBytesPerSec" : 81.37244535962088,
+    "sentKBytesPerSec" : 57.17718543130191
+  }
+}

@@ -1,0 +1,57 @@
+# Build directories
+target/
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Eclipse
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+# NetBeans
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
+
+# JMeter results and logs
+jmeter.log
+*.jtl
+jmeter/results/
+jmeter/html_report/
+jmeter/*_html_report/
+
+# JMeter large result files
+*.jtl
+**/jmeter-results/**/*.jtl
+**/results/**/*.jtl
+variant-a/target/
+
+# Large graph.js files from JMeter reports
+**/graph.js
+
+# Backup files
+*.bak
+
+# Maven shade plugin generated files
+dependency-reduced-pom.xml
